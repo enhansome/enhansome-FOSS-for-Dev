@@ -15,11 +15,11 @@
             "id": 32484381,
             "language": "HTML",
             "license": null,
-            "last_commit": "2026-11-30T20:43:42Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-02T05:55:58Z",
+            "open_issues": 12,
             "owner": "ripienaar",
             "repo": "free-for-dev",
-            "stars": 144525,
+            "stars": 144624,
             "topics": [
               "awesome-list",
               "free-for-developers"
@@ -43,7 +43,7 @@
             "open_issues": 2,
             "owner": "tvvocold",
             "repo": "free-for-dev-zh",
-            "stars": 1717,
+            "stars": 1718,
             "topics": []
           },
           "first_seen": "2026-08-28T21:09:45.620Z"
@@ -64,7 +64,7 @@
             "open_issues": 102,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 545496,
+            "stars": 546155,
             "topics": [
               "awesome",
               "awesome-list",
@@ -89,11 +89,11 @@
                 "id": 16752620,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:22:11Z",
-                "open_issues": 763,
+                "last_commit": "2026-12-01T23:33:50Z",
+                "open_issues": 764,
                 "owner": "gogs",
                 "repo": "gogs",
-                "stars": 48018,
+                "stars": 48022,
                 "topics": [
                   "agent-orchestration",
                   "agentic-ai",
@@ -129,7 +129,7 @@
                 "open_issues": 36,
                 "owner": "gitlabhq",
                 "repo": "gitlabhq",
-                "stars": 24573,
+                "stars": 24574,
                 "topics": [
                   "gitlab",
                   "rails",
@@ -178,11 +178,11 @@
                 "id": 41881900,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T23:13:50Z",
-                "open_issues": 21962,
+                "last_commit": "2026-12-02T07:00:40Z",
+                "open_issues": 21961,
                 "owner": "microsoft",
                 "repo": "vscode",
-                "stars": 195908,
+                "stars": 195997,
                 "topics": [
                   "editor",
                   "electron",
@@ -209,7 +209,7 @@
                 "open_issues": 993,
                 "owner": "atom",
                 "repo": "atom",
-                "stars": 60667,
+                "stars": 60668,
                 "topics": [
                   "atom",
                   "editor",
@@ -238,7 +238,7 @@
                 "open_issues": 2774,
                 "owner": "adobe",
                 "repo": "brackets",
-                "stars": 32957,
+                "stars": 32955,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:09:45.620Z"
@@ -259,7 +259,7 @@
                 "open_issues": 153,
                 "owner": "CodeboxIDE",
                 "repo": "codebox",
-                "stars": 4150,
+                "stars": 4149,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:09:45.620Z"
@@ -309,11 +309,11 @@
                 "id": 13807606,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T13:42:32Z",
-                "open_issues": 343,
+                "last_commit": "2026-12-01T05:07:35Z",
+                "open_issues": 341,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84683,
+                "stars": 84715,
                 "topics": [
                   "bash",
                   "cli",
@@ -341,11 +341,11 @@
                 "id": 130464961,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:55:40Z",
-                "open_issues": 566,
+                "last_commit": "2026-12-01T18:40:02Z",
+                "open_issues": 576,
                 "owner": "sharkdp",
                 "repo": "bat",
-                "stars": 61641,
+                "stars": 61677,
                 "topics": [
                   "cli",
                   "command-line",
@@ -375,7 +375,7 @@
                 "open_issues": 27,
                 "owner": "Slackadays",
                 "repo": "Clipboard",
-                "stars": 5952,
+                "stars": 5954,
                 "topics": [
                   "bash",
                   "cli",
@@ -451,11 +451,11 @@
                 "id": 1411361734,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-30T03:39:13Z",
+                "last_commit": "2026-12-02T06:16:46Z",
                 "open_issues": 20,
                 "owner": "glimapp",
                 "repo": "glim",
-                "stars": 51,
+                "stars": 53,
                 "topics": [
                   "csv-viewer",
                   "desktop-app",
@@ -503,7 +503,7 @@
                 "open_issues": 276,
                 "owner": "sdelements",
                 "repo": "lets-chat",
-                "stars": 9783,
+                "stars": 9782,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:09:45.620Z"
@@ -520,7 +520,7 @@
                 "id": 27796175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T17:00:05Z",
+                "last_commit": "2026-12-01T23:10:35Z",
                 "open_issues": 55,
                 "owner": "shazow",
                 "repo": "ssh-chat",
@@ -550,7 +550,7 @@
                 "open_issues": 69,
                 "owner": "hbons",
                 "repo": "SparkleShare",
-                "stars": 5008,
+                "stars": 5009,
                 "topics": [
                   "arch",
                   "backup",
@@ -595,11 +595,11 @@
                 "id": 1222504,
                 "language": "Java",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-30T20:06:32Z",
+                "last_commit": "2026-12-01T20:07:50Z",
                 "open_issues": 0,
                 "owner": "SonarSource",
                 "repo": "sonarqube",
-                "stars": 11230,
+                "stars": 11235,
                 "topics": [
                   "code-quality",
                   "sonarqube",
@@ -627,11 +627,11 @@
                 "id": 1103607,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:44:45Z",
-                "open_issues": 3627,
+                "last_commit": "2026-12-02T04:45:22Z",
+                "open_issues": 3624,
                 "owner": "jenkinsci",
                 "repo": "jenkins",
-                "stars": 26834,
+                "stars": 26844,
                 "topics": [
                   "cicd",
                   "continuous-delivery",
@@ -708,11 +708,11 @@
                 "id": 24594933,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T15:04:04Z",
+                "last_commit": "2026-12-02T06:04:00Z",
                 "open_issues": 23,
                 "owner": "Unleash",
                 "repo": "unleash",
-                "stars": 14353,
+                "stars": 14352,
                 "topics": [
                   "activation-strategies",
                   "collaboration",
@@ -829,11 +829,11 @@
                 "id": 747755,
                 "language": "PHP",
                 "license": null,
-                "last_commit": "2026-11-26T12:01:56Z",
+                "last_commit": "2026-12-01T07:37:48Z",
                 "open_issues": 94,
                 "owner": "mantisbt",
                 "repo": "mantisbt",
-                "stars": 1812,
+                "stars": 1813,
                 "topics": [
                   "bugtracker",
                   "hacktoberfest",
@@ -859,7 +859,7 @@
                 "open_issues": 26,
                 "owner": "bugzilla",
                 "repo": "bugzilla",
-                "stars": 869,
+                "stars": 870,
                 "topics": [
                   "perl"
                 ]
@@ -940,11 +940,11 @@
                 "id": 6768710,
                 "language": "Ruby",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:05:09Z",
+                "last_commit": "2026-12-02T07:45:08Z",
                 "open_issues": 3,
                 "owner": "redmine",
                 "repo": "redmine",
-                "stars": 6103,
+                "stars": 6104,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:09:45.620Z"
@@ -968,8 +968,8 @@
                 "id": 22442668,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T17:14:16Z",
-                "open_issues": 309,
+                "last_commit": "2026-12-02T01:03:30Z",
+                "open_issues": 318,
                 "owner": "openshift",
                 "repo": "origin",
                 "stars": 8691,
@@ -1075,7 +1075,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:15:21.706Z",
+    "last_updated": "2026-12-02T07:46:28.367Z",
     "original_repository_info": {
       "archived": false,
       "description": "A hub of Free and open-source software for developers",
@@ -1087,7 +1087,7 @@
       "open_issues": 8,
       "owner": "tvvocold",
       "repo": "FOSS-for-Dev",
-      "stars": 1469,
+      "stars": 1471,
       "topics": []
     },
     "original_repository_sha": "c2fdab26bf39764b5cb5106934b2db70d59c2ec5",
